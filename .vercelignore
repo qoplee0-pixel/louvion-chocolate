@@ -7,6 +7,5 @@ data/
 
 # Docs and other hosts' config — no reason to ship them.
 README.md
-CLAUDE.md
 .netlify/
 .git/
